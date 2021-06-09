@@ -1,4 +1,4 @@
-Provided another container running clickhouse, called clickhouse-experiments with a 
+Provided another container running clickhouse, called `clickhouse-experiments`
 
 1. `docker build . --build-arg PG_VERSION=12 -t postgres_clickhouse:latest -f Dockerfile.devel`
 2. `docker run --name postgres_clickhouse_1 -d -p5432:5432 -e POSTGRES_AUTH_METHOD=trust -e POSTGRES_PASSWORD=pass postgres_clickhouse`
